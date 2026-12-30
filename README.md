@@ -95,4 +95,6 @@ For a compatibility report or bug, please open a [GitHub Issue](https://github.c
 
 Free independent project. Support is voluntary. Not affiliated with HONOR, HUAWEI or Google.
 
+If you find **AutoFace** useful, give it a ⭐ on [GitHub](https://github.com/Haradreamer/Honor-AutoFace). It helps the project grow.
+
 **Haradreamer**
