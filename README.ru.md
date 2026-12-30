@@ -73,4 +73,6 @@
 
 Бесплатный независимый проект. Добровольная поддержка разработки. Не является официальным продуктом HONOR, HUAWEI или Google.
 
+Если **AutoFace** вам полезен, поставьте ⭐ на [GitHub](https://github.com/Haradreamer/Honor-AutoFace). Это помогает развитию проекта.
+
 **Haradreamer**
